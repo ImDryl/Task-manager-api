@@ -1,6 +1,6 @@
 # Task Manager API
 
-A robust backend API for managing tasks, built with **Symfony**, **API Platform**, and **Docker**. This project demonstrates a full CRUD (Create, Read, Update, Delete) system with a MySQL database.
+A  backend API for managing tasks, built with **Symfony**, **API Platform**, and **Docker**. This project demonstrates a full CRUD (Create, Read, Update, Delete) system with a MySQL database.
 
 ##  Tech Stack
 * **Framework:** Symfony
